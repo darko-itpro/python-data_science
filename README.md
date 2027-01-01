@@ -31,6 +31,8 @@ avec `uv`. Mais ce projet est déjà géré avec `uv` comme le témoigne la pré
 uv sync
 ```
 
+Notez que le projet est configuré pour n'utiliser que les installation système de Python.
+
 ## Environnement de travail
 
 ### Les notebooks Jupyter et Jupyter Lab
